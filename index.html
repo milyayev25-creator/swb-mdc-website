@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SouthWest Broward Memory Disorder Clinic</title>
+<meta name="description" content="SouthWest Broward Memory Disorder Clinic: memory evaluations, caregiver support, education and research for families in South and West Broward County, Florida.">
+<link rel="icon" href="img/i01.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Source Sans 3',system-ui,sans-serif;color:#3D3050;background:#F7F3FA}
+a{color:#5B2A8C}a:hover{color:#3F1A63}
+img{max-width:100%}
+input{font-family:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #F2B84B;outline-offset:2px}
+</style>
+</head>
+<body>
+<!--
+DEVELOPER NOTES  SouthWest Broward Memory Disorder Clinic, Inc.  (swbrowardmdc.org)
+
+WHAT THIS FILE IS
+A complete, self-contained, two view website in one HTML file. All images are embedded, so no other files are needed.
+  View 1, Home: the default view (all main sections).
+  View 2, Outreach: shown when the address ends in #outreach (the menu links to it). A filterable photo gallery with a lightbox.
+Everything uses plain HTML, inline CSS and a small amount of vanilla JavaScript at the bottom. There are no frameworks.
+Fonts (Source Serif 4, Source Sans 3) load from Google Fonts; the page falls back to Georgia and system fonts if offline.
+
+TO DO BEFORE LAUNCH
+1. Replace every bracketed placeholder: [PHONE NUMBER], [STREET ADDRESS], [CITY], [ZIP], [DATE], [DAYS AND HOURS],
+   [VIDEO: Caregivers Day] and its description.
+2. The contact form is a visual mock only. It does not send anything. Connect it to a HIPAA compliant form vendor with a
+   Business Associate Agreement, and ask only for name, phone and best time to call. Do not collect medical details.
+3. Add the pages linked from the Important notices section: Notice of Privacy Practices, website privacy policy,
+   nondiscrimination notice with language assistance, and accessibility statement.
+4. Turn off third party ad tracking pixels on any page with appointment or health content.
+5. Split the Outreach view into its own page (outreach.html) if preferred, and change the "#outreach" links.
+6. Photos may need a photographer credit or permission, and every recognizable person should have agreed to appear.
+7. Designation wording: until the clinic is formally designated, do NOT say it is state designated, funded or sponsored
+   by the Florida Department of Elder Affairs. The attorney (Alan Cohn) should approve all designation, sponsorship,
+   privacy and disclaimer language before launch.
+8. Optional: translate to Spanish and Haitian Creole; run a WCAG 2.2 AA accessibility audit.
+
+BRAND
+Purple palette: #2A1544 (deep), #5B2A8C (primary), #EEE5F6 (light), #F7F3FA (page), gold accent in the logo #F2B84B.
+-->
+
+<div id="view-home">
+<div id="top" style="font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 18px; line-height: 1.6; color: #3D3050; background: #F7F3FA">
+
+<!-- Top bar -->
+<div style="background: #2F1750; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 10px 32px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 16px">
+<span>Serving South and West Broward County, Florida</span>
+<span>Call us: [PHONE NUMBER]</span>
+</div>
+</div>
+
+<!-- Navigation -->
+<div style="background: #FFFFFF; border-bottom: 1px solid #DACBE8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<a href="#top" aria-label="SouthWest Broward Memory Disorder Clinic, home" style="display: block; text-decoration: none">
+<img src="img/i01.svg" alt="SouthWest Broward Memory Disorder Clinic logo" style="display: block; height: 64px; width: auto; max-width: 100%">
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 17px; font-weight: 600">
+<a href="#services" style="color: #2A1544; text-decoration: none; padding: 10px 12px">Services</a>
+<a href="#expect" style="color: #2A1544; text-decoration: none; padding: 10px 12px">What to Expect</a>
+<a href="#caregivers" style="color: #2A1544; text-decoration: none; padding: 10px 12px">Caregivers</a>
+<a href="#research" style="color: #2A1544; text-decoration: none; padding: 10px 12px">Research</a>
+<a href="#outreach" style="color: #2A1544; text-decoration: none; padding: 10px 12px">Outreach</a>
+<a href="#team" style="color: #2A1544; text-decoration: none; padding: 10px 12px">Our Team</a>
+<a href="#faq" style="color: #2A1544; text-decoration: none; padding: 10px 12px">FAQ</a>
+<a href="#contact" style="background: #5B2A8C; color: #FFFFFF; text-decoration: none; padding: 12px 22px; border-radius: 8px; margin-left: 8px">Request an Evaluation</a>
+</div>
+</div>
+</div>
+
+<!-- Hero -->
+<div style="background: #EEE5F6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">A FLORIDA NONPROFIT FOR MEMORY CARE</div>
+<h1 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 54px; line-height: 1.12; color: #2A1544; margin: 16px 0 20px 0">Answers, care and support for memory concerns, close to home.</h1>
+<p style="font-size: 21px; margin: 0 0 32px 0; max-width: 620px">SouthWest Broward Memory Disorder Clinic offers memory evaluations, caregiver support, education and research for families affected by Alzheimer's disease and related dementias.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<a href="#contact" style="background: #5B2A8C; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 15px 28px; border-radius: 8px; font-size: 19px">Request a Memory Evaluation</a>
+<a href="#expect" style="background: #FFFFFF; color: #2A1544; text-decoration: none; font-weight: 700; padding: 15px 28px; border-radius: 8px; font-size: 19px; border: 2px solid #2A1544">See What to Expect</a>
+</div>
+<p style="font-size: 17px; margin: 28px 0 0 0; color: #54476A">In person or by telehealth. Open to everyone in our service area, regardless of insurance coverage or ability to pay.</p>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 22px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 26px; color: #2A1544">Who we help</div>
+<div>
+<div style="font-weight: 700; color: #2A1544">Adults 18 and older</div>
+<div style="font-size: 17px">Anyone with memory loss or other changes in thinking, whether you come on your own or someone refers you.</div>
+</div>
+<div>
+<div style="font-weight: 700; color: #2A1544">Family members and caregivers</div>
+<div style="font-size: 17px">Training, support groups and written resources for the people who help every day.</div>
+</div>
+<div>
+<div style="font-weight: 700; color: #2A1544">Doctors, social workers and care providers</div>
+<div style="font-size: 17px">Education on early warning signs and referrals from respite and adult day care providers.</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Signs -->
+<div style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">WHEN TO ASK FOR HELP</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #2A1544; margin: 12px 0 16px 0">Not every memory change is dementia. An evaluation finds the cause.</h2>
+<p style="margin: 0 0 32px 0; max-width: 760px">Some causes of memory trouble can be treated. If you notice any of these changes in yourself or someone you love, a visit is a good next step.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 12px; padding: 20px 24px">Memory loss that disrupts daily life</div>
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 12px; padding: 20px 24px">Trouble planning, solving problems or following familiar steps</div>
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 12px; padding: 20px 24px">Confusion about time, place or people</div>
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 12px; padding: 20px 24px">Getting lost in familiar places, or concerns about driving safety</div>
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 12px; padding: 20px 24px">Changes in mood, personality or judgment</div>
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 12px; padding: 20px 24px">Trouble finding words or following a conversation</div>
+</div>
+</div>
+</div>
+
+<!-- What to expect -->
+<div id="expect" style="background: #F7F3FA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">WHAT TO EXPECT</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #2A1544; margin: 12px 0 16px 0">Your memory evaluation, step by step</h2>
+<p style="margin: 0 0 36px 0; max-width: 760px">We know this can feel stressful. Our team takes the time to listen, explains each step, and makes sure you leave with a plan.</p>
+<div style="display: flex; flex-direction: column; gap: 16px">
+
+<div style="display: flex; gap: 20px; align-items: flex-start; background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 12px; padding: 24px">
+<div style="flex: 0 0 48px; width: 48px; height: 48px; border-radius: 24px; background: #5B2A8C; color: #FFFFFF; font-weight: 700; font-size: 22px; display: flex; align-items: center; justify-content: center">1</div>
+<div style="flex: 1 1 auto; min-width: 0">
+<div style="font-weight: 700; font-size: 20px; color: #2A1544">Reach out</div>
+<div>Call us or send a request. You can contact us yourself, or a family member, doctor, respite provider or adult day care provider can refer you. No one is turned away because of insurance or ability to pay.</div>
+</div>
+</div>
+
+<div style="display: flex; gap: 20px; align-items: flex-start; background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 12px; padding: 24px">
+<div style="flex: 0 0 48px; width: 48px; height: 48px; border-radius: 24px; background: #5B2A8C; color: #FFFFFF; font-weight: 700; font-size: 22px; display: flex; align-items: center; justify-content: center">2</div>
+<div style="flex: 1 1 auto; min-width: 0">
+<div style="font-weight: 700; font-size: 20px; color: #2A1544">The evaluation visit</div>
+<div>The clinical team reviews health history and medicines, checks memory and thinking, and learns how daily life is going. We also talk with families about driving safety. Visits can be in person or by telehealth.</div>
+</div>
+</div>
+
+<div style="display: flex; gap: 20px; align-items: flex-start; background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 12px; padding: 24px">
+<div style="flex: 0 0 48px; width: 48px; height: 48px; border-radius: 24px; background: #5B2A8C; color: #FFFFFF; font-weight: 700; font-size: 22px; display: flex; align-items: center; justify-content: center">3</div>
+<div style="flex: 1 1 auto; min-width: 0">
+<div style="font-weight: 700; font-size: 20px; color: #2A1544">Your results, in plain language</div>
+<div>We explain what we found, including a diagnosis when one can be made. We also look for other health conditions that may be adding to memory problems and recommend treatment for them.</div>
+</div>
+</div>
+
+<div style="display: flex; gap: 20px; align-items: flex-start; background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 12px; padding: 24px">
+<div style="flex: 0 0 48px; width: 48px; height: 48px; border-radius: 24px; background: #5B2A8C; color: #FFFFFF; font-weight: 700; font-size: 22px; display: flex; align-items: center; justify-content: center">4</div>
+<div style="flex: 1 1 auto; min-width: 0">
+<div style="font-weight: 700; font-size: 20px; color: #2A1544">A plan and written resources</div>
+<div>You take home written information about local help, including Silver Alert, the Elder Helpline, support groups, respite care, research opportunities and Special Needs Shelter registration. We will help you register for the shelter if you ask.</div>
+</div>
+</div>
+
+<div style="display: flex; gap: 20px; align-items: flex-start; background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 12px; padding: 24px">
+<div style="flex: 0 0 48px; width: 48px; height: 48px; border-radius: 24px; background: #5B2A8C; color: #FFFFFF; font-weight: 700; font-size: 22px; display: flex; align-items: center; justify-content: center">5</div>
+<div style="flex: 1 1 auto; min-width: 0">
+<div style="font-weight: 700; font-size: 20px; color: #2A1544">Follow up as needs change</div>
+<div>Follow up visits help with medicine questions, changes in behavior, and re-evaluation over time.</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- Services -->
+<div id="services" style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">OUR SERVICES</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #2A1544; margin: 12px 0 16px 0">Diagnosis, education and research under one roof</h2>
+<p style="margin: 0 0 36px 0; max-width: 780px">A Memory Disorder Clinic evaluates and diagnoses, connects families to help, studies how to care better, and teaches caregivers and professionals. Here is what that means for you.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5B2A8C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg>
+<h3 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544; margin: 14px 0 8px 0">Memory Evaluation</h3>
+<p style="margin: 0 0 12px 0">A full clinical assessment for adults 18 and older who have, or may have, Alzheimer's disease or a related dementia. You can refer yourself, or be referred by family, a doctor, or a respite or adult day care provider.</p>
+<p style="margin: 0">Evaluations include a conversation about driving safety, and can be done in person or by telehealth.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5B2A8C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>
+<h3 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544; margin: 14px 0 8px 0">Follow Up Visits</h3>
+<p style="margin: 0">Return visits for medicine management, help with changes in behavior, and re-evaluation as memory and daily needs change.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5B2A8C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+<h3 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544; margin: 14px 0 8px 0">Information and Referral</h3>
+<p style="margin: 0">Written guidance on community help, and connections to local aging services, support groups, respite care and research opportunities. We also look for other health conditions that may be contributing and recommend treatment.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5B2A8C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg>
+<h3 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544; margin: 14px 0 8px 0">Caregiver Training and Support</h3>
+<p style="margin: 0">Practical training presentations and support groups that build knowledge and caregiving skills. Events are free to attend and offered in person and online.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5B2A8C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z"/></svg>
+<h3 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544; margin: 14px 0 8px 0">Education for Professionals</h3>
+<p style="margin: 0">Training for doctors, nurses, social workers, aging agency staff and respite and adult day care providers on early warning signs, the benefits of early detection, and how our clinic can help.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5B2A8C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 19a1.5 1.5 0 0 0 1.3 2h11.4A1.5 1.5 0 0 0 19 19l-5-10V3"/></svg>
+<h3 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544; margin: 14px 0 8px 0">Research</h3>
+<p style="margin: 0">Applied research that improves how memory disorders are diagnosed and treated, and how families are supported. Taking part is always your choice.</p>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- Caregivers -->
+<div id="caregivers" style="background: #2A1544; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 480px; min-width: 0">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #D9C2F0">FOR CAREGIVERS</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #FFFFFF; margin: 12px 0 16px 0">You are part of the care team, and you deserve support too.</h2>
+<p style="margin: 0 0 24px 0; color: #EFE6F7; font-size: 19px">Caring for someone with memory loss is hard work. We offer caregivers education, skills training and a place to ask questions, and we make sure every family leaves with information about local help.</p>
+<a href="#contact" style="display: inline-block; background: #FFFFFF; color: #2A1544; text-decoration: none; font-weight: 700; padding: 15px 28px; border-radius: 8px; font-size: 19px">Ask About Caregiver Support</a>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="background: #3B2260; border-radius: 12px; padding: 18px 22px"><span style="font-weight: 700">Silver Alert information.</span> What it is and how families can prepare.</div>
+<div style="background: #3B2260; border-radius: 12px; padding: 18px 22px"><span style="font-weight: 700">Elder Helpline.</span> A statewide number for questions about aging services.</div>
+<div style="background: #3B2260; border-radius: 12px; padding: 18px 22px"><span style="font-weight: 700">Support groups and respite care.</span> Connections to local groups and breaks for caregivers.</div>
+<div style="background: #3B2260; border-radius: 12px; padding: 18px 22px"><span style="font-weight: 700">Special Needs Shelter registration.</span> Help registering before a storm.</div>
+<div style="background: #3B2260; border-radius: 12px; padding: 18px 22px"><span style="font-weight: 700">Free to attend.</span> Our memory screenings and training events do not cost anything.</div>
+</div>
+</div>
+</div>
+
+<!-- Education and outreach -->
+<div style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">EDUCATION AND COMMUNITY</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #2A1544; margin: 12px 0 32px 0">Bringing dementia education into the community</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 340px; min-width: 0; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<h3 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px; color: #2A1544; margin: 0 0 8px 0">Training events every quarter</h3>
+<p style="margin: 0">Presentations, programs and support groups for caregivers and for people who work with or meet people with dementia. We hold events in person and online, including in low income, rural and minority communities.</p>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<h3 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px; color: #2A1544; margin: 0 0 8px 0">Partners across Broward</h3>
+<p style="margin: 0">We take part in the Dementia Care and Cure Initiative task force, work with the area's aging agencies and their service providers, and review and update our training programs every year.</p>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<h3 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px; color: #2A1544; margin: 0 0 8px 0">Safety and awareness</h3>
+<p style="margin: 0">We support Silver Alert efforts by following up on cases in our area to help keep people with dementia and their caregivers safe, and we offer dementia friendly training for local businesses.</p>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Research -->
+<div id="research" style="background: #EEE5F6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">RESEARCH</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #2A1544; margin: 12px 0 16px 0">Research that stays close to real families</h2>
+<p style="margin: 0 0 16px 0">Our research is practical. We study better ways to diagnose memory disorders, treatment approaches, and the supports that help people with Alzheimer's disease and related memory disorders, and the caregivers who help them.</p>
+<p style="margin: 0">We work with Nova Southeastern University, the State of Florida Brain Bank, other memory disorder clinics, and other partners. Ask about research opportunities at any visit. Taking part is always voluntary and never affects your care.</p>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 16px; padding: 32px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544; margin: 0 0 12px 0">What research can include</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="padding: 12px 0; border-bottom: 1px solid #DACBE8">Diagnostic tools and techniques</div>
+<div style="padding: 12px 0; border-bottom: 1px solid #DACBE8">Therapeutic approaches and treatment options</div>
+<div style="padding: 12px 0; border-bottom: 1px solid #DACBE8">Supportive services for patients and caregivers</div>
+<div style="padding: 12px 0">Learning about causes and prevention over time</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Team -->
+<div id="team" style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">BOARD OF DIRECTORS AND OFFICERS</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #2A1544; margin: 12px 0 32px 0">Physicians, researchers and community leaders</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<img src="img/i02.jpg" alt="Portrait of Dr. Erik Ilyayev" style="display: block; width: 200px; height: 200px; border-radius: 100px; object-fit: cover; margin-bottom: 16px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544">Erik Ilyayev, MD</div>
+<div style="font-weight: 700; color: #5B2A8C; margin: 2px 0 12px 0">President, Board of Directors</div>
+<p style="margin: 0">A physician and Certified Dementia Practitioner who has practiced since 2012. Dr. Ilyayev serves on the board of the Alzheimer's Association Southeast Florida Chapter, and speaks and publishes on dementia care.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<img src="img/i02.jpg" alt="Portrait of Dr. Naushira Pandya" style="display: block; width: 200px; height: 200px; border-radius: 100px; object-fit: cover; margin-bottom: 16px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544">Naushira Pandya, MD</div>
+<div style="font-weight: 700; color: #5B2A8C; margin: 2px 0 12px 0">Board of Directors</div>
+<p style="margin: 0">Professor and Chair of the Department of Geriatrics at Nova Southeastern University and a past president of AMDA, the Society for Post Acute and Long Term Care Medicine. Board certified in internal medicine, geriatrics, and endocrinology and metabolism, she teaches students, residents and fellows and maintains an active clinical practice.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<img src="img/i02.jpg" alt="Portrait of Sarah Simani" style="display: block; width: 200px; height: 200px; border-radius: 100px; object-fit: cover; margin-bottom: 16px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544">Sarah Simani, Esq.</div>
+<div style="font-weight: 700; color: #5B2A8C; margin: 2px 0 12px 0">Board of Directors</div>
+<p style="margin: 0">An attorney in Boca Raton, Florida, whose practice focuses on estate planning, probate, trust administration and guardianship. She helps families plan for incapacity and brings that experience to the clinic's board.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<img src="img/i02.jpg" alt="Portrait of Inessa Kalantarova" style="display: block; width: 200px; height: 200px; border-radius: 100px; object-fit: cover; margin-bottom: 16px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544">Inessa Kalantarova</div>
+<div style="font-weight: 700; color: #5B2A8C; margin: 2px 0 12px 0">Secretary</div>
+<p style="margin: 0">Keeps the clinic's official records and meeting minutes. Inessa brings more than a decade of experience in healthcare coordination, including leading a team of liaisons who coordinated care for more than 1,000 patients with labs, imaging, hospitals and long term care providers.</p>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- Community work -->
+<div id="community" style="background: #EEE5F6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">THE GROUNDWORK</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #2A1544; margin: 12px 0 16px 0">Dr. Ilyayev's work with families and caregivers</h2>
+<p style="margin: 0 0 36px 0; max-width: 820px">Before this clinic was formed, Dr. Erik Ilyayev was already teaching caregivers, speaking with families and working with community partners on dementia education. This is the experience the clinic is built on. See photos from community talks, conferences, advocacy and partner events.</p>
+
+<div style="margin-bottom: 40px">
+<a href="#outreach" style="display: inline-block; background: #5B2A8C; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 15px 28px; border-radius: 8px; font-size: 19px">See Our Outreach in Photos</a>
+</div>
+
+<h3 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 26px; color: #2A1544; margin: 0 0 16px 0">Research and publications</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+
+<div style="flex: 1 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<div style="display: inline-block; font-size: 14px; font-weight: 700; letter-spacing: 0.04em; color: #FFFFFF; background: #5B2A8C; padding: 5px 12px; border-radius: 999px; margin-bottom: 12px">BEST STUDENT RESEARCH IDEA AWARD, 2026</div>
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.3; color: #2A1544; margin-bottom: 8px">From Information to Action: Evaluating the GUIDE Model as a Knowledge Management Framework for Reducing Caregiver Burnout</div>
+<p style="margin: 0 0 12px 0; font-size: 16px; color: #54476A">Michelle Ramim, Prathiv Raj Ramesh Babu, Fariha Unnisa and Erik Ilyayev, Nova Southeastern University</p>
+<p style="margin: 0 0 14px 0">This study evaluates the CMS GUIDE Model as a framework for reducing caregiver burnout. It was presented at the 2026 KM Conference in Lisbon, Portugal, where it received the Best Student Research Idea Award.</p>
+<a href="http://iiakm.org/awards/bestpaper.php" style="font-weight: 700">See the award listing</a>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
+<div style="display: inline-block; font-size: 14px; font-weight: 700; letter-spacing: 0.04em; color: #5B2A8C; background: #EEE5F6; padding: 5px 12px; border-radius: 999px; margin-bottom: 12px">IN PROGRESS</div>
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.3; color: #2A1544; margin-bottom: 8px">An integrated dementia home care model</div>
+<p style="margin: 0 0 12px 0">With Dr. Naushira Pandya, Dr. Michelle Ramim and a team of student researchers at Nova Southeastern University, we are building on the CMS GUIDE Model to study an integrated way of caring for people with dementia at home.</p>
+<p style="margin: 0">We hope to share this work at the Alzheimer’s Association International Conference in Chicago, July 18 to 21, 2027.</p>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- FAQ -->
+<div id="faq" style="background: #F7F3FA">
+<div style="max-width: 1000px; margin: 0 auto; padding: 72px 32px">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">QUESTIONS FAMILIES ASK</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #2A1544; margin: 12px 0 32px 0">Frequently asked questions</h2>
+<div style="display: flex; flex-direction: column; gap: 16px">
+
+<div style="background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 12px; padding: 24px">
+<h3 style="font-size: 20px; font-weight: 700; color: #2A1544; margin: 0 0 8px 0">What is a Memory Disorder Clinic?</h3>
+<p style="margin: 0">In Florida, memory disorder clinics are research oriented programs that diagnose memory disorders, connect families to services, conduct research, and develop training and education for caregivers and professionals. We are a nonprofit working toward state designation as one of these clinics.</p>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 12px; padding: 24px">
+<h3 style="font-size: 20px; font-weight: 700; color: #2A1544; margin: 0 0 8px 0">Who can be seen?</h3>
+<p style="margin: 0">Adults 18 and older who have, or may have, Alzheimer's disease or a related dementia. Education, training and information are open to anyone, and caregivers are a priority.</p>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 12px; padding: 24px">
+<h3 style="font-size: 20px; font-weight: 700; color: #2A1544; margin: 0 0 8px 0">Do I need a referral?</h3>
+<p style="margin: 0">No. You can contact us yourself, or a family member, doctor, respite provider or adult day care provider can refer you.</p>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 12px; padding: 24px">
+<h3 style="font-size: 20px; font-weight: 700; color: #2A1544; margin: 0 0 8px 0">What does it cost?</h3>
+<p style="margin: 0">No one in our service area is turned away because of insurance coverage or ability to pay. Memory screenings and our training events are free. Call us to talk about your situation.</p>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 12px; padding: 24px">
+<h3 style="font-size: 20px; font-weight: 700; color: #2A1544; margin: 0 0 8px 0">Can I have my visit by telehealth?</h3>
+<p style="margin: 0">Yes. Evaluations can be done in person or by telehealth, whichever works best for your family.</p>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #DACBE8; border-radius: 12px; padding: 24px">
+<h3 style="font-size: 20px; font-weight: 700; color: #2A1544; margin: 0 0 8px 0">Is this an emergency line?</h3>
+<p style="margin: 0">No. If you have a medical emergency, call 911. If someone with dementia is missing, call 911 and ask about a Silver Alert.</p>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- Visit -->
+<div id="visit" style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 540px; min-width: 0; position: relative; padding: 0 0 24px 24px">
+<div aria-hidden="true" style="position: absolute; left: 0; bottom: 0; width: 82%; height: 82%; background: #EEE5F6; border-radius: 20px"></div>
+<div style="position: relative">
+<img src="img/i03.jpg" alt="Exterior of the future clinic building, a single story white building with several entrance doors and windows, seen from the street with trees behind it" style="display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid #DACBE8; box-shadow: 0 12px 32px rgba(42, 21, 68, 0.18)">
+<div style="position: absolute; top: 16px; left: 16px; background: #5B2A8C; color: #FFFFFF; font-weight: 700; font-size: 15px; letter-spacing: 0.08em; padding: 8px 16px; border-radius: 999px">FUTURE HOME</div>
+</div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">COMING SOON</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #2A1544; margin: 12px 0 16px 0">The future home of SouthWest Broward Memory Disorder Clinic</h2>
+<p style="margin: 0 0 20px 0">This building was recently purchased and is being prepared to become the clinic's home. It will bring memory evaluations, caregiver classes, support groups and professional education together in one welcoming place, close to the families of South and West Broward.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px">
+<span style="background: #EEE5F6; color: #2A1544; font-weight: 600; font-size: 16px; padding: 8px 16px; border-radius: 999px">Memory evaluations</span>
+<span style="background: #EEE5F6; color: #2A1544; font-weight: 600; font-size: 16px; padding: 8px 16px; border-radius: 999px">Caregiver training</span>
+<span style="background: #EEE5F6; color: #2A1544; font-weight: 600; font-size: 16px; padding: 8px 16px; border-radius: 999px">Support groups</span>
+<span style="background: #EEE5F6; color: #2A1544; font-weight: 600; font-size: 16px; padding: 8px 16px; border-radius: 999px">Professional education</span>
+<span style="background: #EEE5F6; color: #2A1544; font-weight: 600; font-size: 16px; padding: 8px 16px; border-radius: 999px">Research</span>
+</div>
+<div style="border-top: 1px solid #DACBE8; padding-top: 20px; display: flex; flex-direction: column; gap: 8px">
+<div><span style="font-weight: 700; color: #2A1544">Address:</span> [STREET ADDRESS], [CITY], Florida [ZIP]</div>
+<div><span style="font-weight: 700; color: #2A1544">Planned opening:</span> [DATE]</div>
+<div><span style="font-weight: 700; color: #2A1544">Hours:</span> [DAYS AND HOURS]</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Contact -->
+<div id="contact" style="background: #5B2A8C; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 440px; min-width: 0">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #E4D3F5">REQUEST AN EVALUATION</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #FFFFFF; margin: 12px 0 16px 0">Let's talk about next steps.</h2>
+<p style="margin: 0 0 24px 0; font-size: 19px; color: #F1EAF8">Tell us how to reach you and our team will call to learn about your concerns and schedule a visit. You can also call us directly.</p>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 18px">
+<div style="font-weight: 700">Phone: [PHONE NUMBER]</div>
+<div>[STREET ADDRESS], [CITY], Florida [ZIP]</div>
+<div>Hours: [DAYS AND HOURS]</div>
+</div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; background: #FFFFFF; color: #3D3050; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="req-name" style="font-weight: 700; color: #2A1544">Your name</label>
+<input id="req-name" type="text" style="font-size: 18px; padding: 12px 14px; border: 2px solid #8E72AD; border-radius: 8px; min-height: 24px; background: #FFFFFF; color: #3D3050">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="req-phone" style="font-weight: 700; color: #2A1544">Phone number</label>
+<input id="req-phone" type="text" style="font-size: 18px; padding: 12px 14px; border: 2px solid #8E72AD; border-radius: 8px; min-height: 24px; background: #FFFFFF; color: #3D3050">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="req-time" style="font-weight: 700; color: #2A1544">Best time to call</label>
+<input id="req-time" type="text" style="font-size: 18px; padding: 12px 14px; border: 2px solid #8E72AD; border-radius: 8px; min-height: 24px; background: #FFFFFF; color: #3D3050">
+</div>
+<p style="margin: 0; font-size: 16px; color: #54476A">Please do not include medical details here. We will talk with you by phone. This form is not monitored for emergencies.</p>
+<a href="#contact" style="display: inline-block; text-align: center; background: #5B2A8C; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 15px 28px; border-radius: 8px; font-size: 19px">Send My Request</a>
+</div>
+</div>
+</div>
+
+<!-- Notices -->
+<div id="notices" style="background: #FFFFFF; border-top: 1px solid #DACBE8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 32px">
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 28px; color: #2A1544; margin: 0 0 24px 0">Important notices</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; font-size: 16px; line-height: 1.6">
+<div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Designation status</div>SouthWest Broward Memory Disorder Clinic, Inc. is an independent Florida nonprofit organization working toward designation as a Memory Disorder Clinic under Sections 430.501 through 430.504, Florida Statutes. We are not currently designated, funded or sponsored by the State of Florida Department of Elder Affairs.</div>
+<div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Medical disclaimer</div>Information on this site is for general education and is not medical advice, diagnosis or treatment. It cannot replace an evaluation by a qualified clinician.</div>
+<div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Emergencies</div>This website and its forms are not monitored for emergencies. For a medical emergency, call 911. If someone with dementia is missing, call 911 and ask about a Silver Alert. For a mental health crisis, call or text 988.</div>
+<div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Privacy and HIPAA</div>[Notice of Privacy Practices and website privacy policy to be posted before launch.] Please do not send medical information through this site.</div>
+<div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Nondiscrimination</div>[Nondiscrimination notice and language assistance information to be posted before launch.]</div>
+<div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Accessibility</div>We want this site to work for everyone. If you have trouble using any part of it, call [PHONE NUMBER] and we will help.</div>
+</div>
+</div>
+</div>
+
+<!-- Footer -->
+<div style="background: #2F1750; color: #EFE6F7">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; font-size: 16px">
+<div style="flex: 1 1 100%; padding-bottom: 8px">
+<img src="img/i01.svg" alt="SouthWest Broward Memory Disorder Clinic logo" style="display: block; height: 64px; width: auto; max-width: 100%">
+</div>
+<span>© 2026 SouthWest Broward Memory Disorder Clinic, Inc. swbrowardmdc.org</span>
+<span style="display: flex; flex-wrap: wrap; gap: 4px 20px">
+<a href="#notices" style="color: #FFFFFF; padding: 8px 0">Notices</a>
+<a href="#faq" style="color: #FFFFFF; padding: 8px 0">FAQ</a>
+<a href="#contact" style="color: #FFFFFF; padding: 8px 0">Contact</a>
+<a href="#top" style="color: #FFFFFF; padding: 8px 0">Back to top</a>
+</span>
+</div>
+</div>
+
+</div>
+</div>
+
+<div id="view-outreach" style="display:none">
+
+<div id="out-top" style="font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 18px; line-height: 1.6; color: #3D3050; background: #F7F3FA">
+
+<div style="background: #2F1750; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 10px 32px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 16px">
+<span>Serving South and West Broward County, Florida</span>
+<span>Call us: [PHONE NUMBER]</span>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 1px solid #DACBE8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<a href="#top" aria-label="SouthWest Broward Memory Disorder Clinic, home" style="display: block; text-decoration: none">
+<img src="img/i01.svg" alt="SouthWest Broward Memory Disorder Clinic logo" style="display: block; height: 64px; width: auto; max-width: 100%">
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 17px; font-weight: 600">
+<a href="#top" style="color: #2A1544; text-decoration: none; padding: 10px 12px">Home</a>
+<a href="#out-gallery" aria-current="page" style="color: #5B2A8C; text-decoration: none; padding: 10px 12px; border-bottom: 3px solid #5B2A8C">Outreach</a>
+<a href="#contact" style="background: #5B2A8C; color: #FFFFFF; text-decoration: none; padding: 12px 22px; border-radius: 8px; margin-left: 8px">Request an Evaluation</a>
+</div>
+</div>
+</div>
+
+<div style="background: #EEE5F6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 32px">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">OUR OUTREACH</div>
+<h1 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 48px; line-height: 1.15; color: #2A1544; margin: 14px 0 18px 0">Real people. Real conversations.</h1>
+<p style="margin: 0; font-size: 20px; max-width: 840px">For years, Dr. Erik Ilyayev has taught caregivers, spoken with older adults and families, and stood alongside advocates working for people living with dementia. These photos show that work. It happened before the clinic was formed, and it is the groundwork the clinic builds on.</p>
+</div>
+</div>
+
+<div id="out-gallery" style="background: #F7F3FA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 24px 32px">
+<div id="chips" role="group" aria-label="Filter photos by category" style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center"></div>
+<p id="count" style="margin: 20px 0 0 0; font-size: 16px; color: #54476A"></p>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px 72px 32px">
+<div id="grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 28px"></div>
+</div>
+</div>
+
+<div style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<div style="flex: 1 1 560px; min-width: 0">
+<!-- TODO: replace this placeholder with the Caregivers Day video (for example a YouTube or Vimeo embed). -->
+<div style="aspect-ratio: 16 / 9; border: 2px dashed #8E72AD; border-radius: 14px; background: #2A1544; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; color: #EFE6F7; flex-direction: column; gap: 12px">
+<svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#EFE6F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></svg>
+<span>[VIDEO: Caregivers Day]</span>
+</div>
+</div>
+<div style="flex: 1 1 320px; min-width: 0">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">VIDEO</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 32px; line-height: 1.2; color: #2A1544; margin: 10px 0 10px 0">Caregivers Day</h2>
+<p style="margin: 0">[Short description: where it was held, who taught, how many families attended, and which community partners took part.]</p>
+</div>
+</div>
+</div>
+
+<div style="background: #2F1750; color: #EFE6F7">
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px; display: flex; flex-wrap: wrap; gap: 24px 40px; font-size: 16px; line-height: 1.6">
+<div style="flex: 1 1 100%">
+<img src="img/i01.svg" alt="SouthWest Broward Memory Disorder Clinic logo" style="display: block; height: 56px; width: auto; max-width: 100%">
+</div>
+<div style="flex: 1 1 520px; min-width: 0">SouthWest Broward Memory Disorder Clinic, Inc. is an independent Florida nonprofit organization working toward designation as a Memory Disorder Clinic under Sections 430.501 through 430.504, Florida Statutes. We are not currently designated, funded or sponsored by the State of Florida Department of Elder Affairs. Photos on this page show outreach led by Dr. Ilyayev and partners before the clinic was formed.</div>
+<div style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<a href="#top" style="color: #FFFFFF; padding: 8px 0">Back to home page</a>
+<a href="#out-top" style="color: #FFFFFF; padding: 8px 0">Back to top</a>
+</div>
+</div>
+</div>
+
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 1000; background: rgba(26, 12, 44, 0.92); flex-direction: column; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; gap: 16px">
+<img id="lb-img" src="" alt="" style="display: block; max-width: 100%; max-height: 68vh; width: auto; height: auto; object-fit: contain; border-radius: 12px">
+<div style="max-width: 760px; text-align: center; color: #FFFFFF">
+<div id="lb-title" style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.3"></div>
+<div id="lb-caption" style="font-size: 17px; color: #E4D3F5; margin-top: 4px"></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+<button type="button" id="lb-prev" style="font-family: inherit; font-size: 17px; font-weight: 600; min-height: 44px; padding: 10px 22px; border-radius: 8px; border: 2px solid #FFFFFF; background: transparent; color: #FFFFFF; cursor: pointer">Previous</button>
+<button type="button" id="lb-next" style="font-family: inherit; font-size: 17px; font-weight: 600; min-height: 44px; padding: 10px 22px; border-radius: 8px; border: 2px solid #FFFFFF; background: transparent; color: #FFFFFF; cursor: pointer">Next</button>
+<button type="button" id="lb-close" style="font-family: inherit; font-size: 17px; font-weight: 700; min-height: 44px; padding: 10px 22px; border-radius: 8px; border: 2px solid #FFFFFF; background: #FFFFFF; color: #2A1544; cursor: pointer">Close</button>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<script>
+(function(){
+const labels = { talks: 'Community Talks', caregiver: 'Caregiver Education', conf: 'Conferences and Panels', advocacy: 'Advocacy', partners: 'Partners and Events' };
+const all = [
+{ id: 'p01', cat: 'conf', src: 'img/i04.jpg', pos: 'center', title: 'Panel discussion at an innovation event', caption: 'Dr. Ilyayev speaking on a panel with fellow speakers. 2023.', alt: 'Dr. Ilyayev speaking into a microphone on a stage, seated next to two other panelists.' },
+{ id: 'p02', cat: 'conf', src: 'img/i04.jpg', pos: 'center', title: 'Speaker, Florida Innovation Conference', caption: 'Growth Company Spotlight panel at the conference in Lake Buena Vista. November 19, 2024.', alt: 'Conference graphic announcing Dr. Ilyayev as a speaker at the Florida Innovation Conference.' },
+{ id: 'p03', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 55%', title: 'At the Florida Capitol', caption: 'Visiting the Florida Capitol in Tallahassee. February 2025.', alt: 'Dr. Ilyayev standing in front of the Florida Capitol sign.' },
+{ id: 'p04', cat: 'talks', src: 'img/i04.jpg', pos: 'center 35%', title: 'Speaking with older adults', caption: 'Talking with community members at a gathering. October 2025.', alt: 'Dr. Ilyayev standing and speaking to a seated group of older adults in a restaurant.' },
+{ id: 'p05', cat: 'talks', src: 'img/i04.jpg', pos: 'center 35%', title: 'Answering questions from the audience', caption: 'Sharing information with a group of older adults. October 2025.', alt: 'Dr. Ilyayev gesturing while speaking to an audience seated in front of him.' },
+{ id: 'p06', cat: 'conf', src: 'img/i04.jpg', pos: 'center 40%', title: 'Joining the discussion', caption: 'Taking part in a panel question and answer session. November 2025.', alt: 'Dr. Ilyayev speaking into a microphone during a discussion.' },
+{ id: 'p07', cat: 'conf', src: 'img/i04.jpg', pos: 'center 35%', title: 'Speaking at a conference', caption: 'Sharing a perspective with fellow attendees. November 2025.', alt: 'Dr. Ilyayev holding a microphone and gesturing as he speaks.' },
+{ id: 'p08', cat: 'talks', src: 'img/i04.jpg', pos: 'center 35%', title: 'Presenting to a community audience', caption: 'Presenting to a group of older adults. November 2025.', alt: 'Dr. Ilyayev presenting in front of a screen to a seated audience of older adults.' },
+{ id: 'p09', cat: 'conf', src: 'img/i04.jpg', pos: 'center 30%', title: 'BioFlorida event', caption: 'Dr. Ilyayev at a BioFlorida innovation event. December 2025.', alt: 'Dr. Ilyayev smiling in front of a stage with event screens behind him.' },
+{ id: 'p10', cat: 'talks', src: 'img/i04.jpg', pos: 'center 30%', title: 'Visiting with community members', caption: 'Meeting with two older community members over coffee. January 2026.', alt: 'Dr. Ilyayev standing behind two seated older women at a cafe, all smiling.' },
+{ id: 'p11', cat: 'partners', src: 'img/i04.jpg', pos: 'center 35%', title: 'Working meeting', caption: 'In a working session with a colleague. February 2026.', alt: 'Dr. Ilyayev speaking in a meeting room while a woman seated beside him smiles.' },
+{ id: 'p12', cat: 'partners', src: 'img/i04.jpg', pos: 'center 35%', title: 'Alzheimer\u2019s Association Sunshine Gala', caption: 'Attending the Alzheimer\u2019s Association Sunshine Gala. April 11, 2026.', alt: 'Dr. Ilyayev posing with six other guests at a purple lit gala.' },
+{ id: 'p13', cat: 'partners', src: 'img/i04.jpg', pos: 'center 40%', title: 'Walk to End Alzheimer\u2019s planning', caption: 'Meeting with community partners for the Walk to End Alzheimer\u2019s in Broward. May 2026.', alt: 'Seven people seated around a conference table with Walk to End Alzheimer\u2019s flyers in front of them.' },
+{ id: 'p14', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 55%', title: 'Advocating in Washington', caption: 'Visiting the U.S. Capitol as an Alzheimer\u2019s advocate. June 2026.', alt: 'Dr. Ilyayev wearing a purple sash in front of the U.S. Capitol.' },
+{ id: 'p15', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 50%', title: 'With fellow advocates at the Capitol', caption: 'Standing with other advocates in Washington. June 2026.', alt: 'Dr. Ilyayev taking a selfie with two other advocates in purple sashes in front of the U.S. Capitol.' },
+{ id: 'p16', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 55%', title: 'Advocacy Forum group photo', caption: 'Joining fellow advocates for a group photo at the Alzheimer\u2019s Association Advocacy Forum. June 2026.', alt: 'Dr. Ilyayev taking a selfie in front of a large group of advocates wearing purple sashes.' },
+{ id: 'p17', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 40%', title: 'Standing with fellow advocates', caption: 'With Florida advocates at the Advocacy Forum in Washington. June 2026.', alt: 'Dr. Ilyayev taking a selfie with two fellow advocates wearing purple sashes, with a crowd behind them.' },
+{ id: 'p18', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 50%', title: 'Florida advocates at the Capitol', caption: 'Standing with fellow advocates in front of the U.S. Capitol. June 2026.', alt: 'Seven advocates in purple posing in front of the U.S. Capitol with a beagle.' },
+{ id: 'p19', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 40%', title: 'On Capitol Hill', caption: 'Visiting a congressional office on Capitol Hill with Florida advocates. June 2026.', alt: 'Nine advocates in purple sashes posing with a staff member outside a congressional office, one holding a beagle.' },
+{ id: 'p20', cat: 'conf', src: 'img/i04.jpg', pos: 'center 38%', title: 'Speaking at the Florida Geriatrics Society', caption: 'Presenting at a Florida Geriatrics Society meeting. June 2026.', alt: 'Dr. Ilyayev speaking on a stage in front of a large screen showing his portrait.' },
+{ id: 'p21', cat: 'partners', src: 'img/i04.jpg', pos: 'center 50%', title: 'Gathering of healthcare professionals', caption: 'Group photo with fellow attendees at a professional meeting. June 2026.', alt: 'About thirty people posing for a group photo in a bright meeting room with an ocean view.' },
+{ id: 'p22', cat: 'partners', src: 'img/i04.jpg', pos: 'center 30%', title: 'Community partner open house', caption: 'Talking with a guest at a home care agency open house with a display on the GUIDE dementia care model. June 2026.', alt: 'Dr. Ilyayev in a pink blazer talking with a man in a blue suit in front of display tables.' },
+{ id: 'p23', cat: 'partners', src: 'img/i04.jpg', pos: 'center 35%', title: 'Greeting community members', caption: 'Greeting guests at a community luncheon. June 2026.', alt: 'Dr. Ilyayev in a blue striped suit greeting an older man at a luncheon.' },
+{ id: 'p24', cat: 'partners', src: 'img/i04.jpg', pos: 'center 30%', title: 'Networking with care providers', caption: 'Talking with an attendee at a networking event. June 2026.', alt: 'Dr. Ilyayev in a blue striped suit talking with a woman holding a card, with other guests behind them.' },
+{ id: 'p25', cat: 'caregiver', src: 'img/i04.jpg', pos: 'center 35%', title: 'Caregiver workshop', caption: 'A working session at a caregiver workshop with partners. July 2026.', alt: 'Dr. Ilyayev standing beside a conference table with seven people seated around it.' },
+{ id: 'p26', cat: 'caregiver', src: 'img/i04.jpg', pos: 'center 40%', title: 'Resource table at Broward Caregivers Day', caption: 'Sharing brain health and dementia resources at Broward Caregivers Day. September 2026.', alt: 'Dr. Ilyayev and four others standing behind a purple table of dementia information brochures.' },
+{ id: 'p27', cat: 'caregiver', src: 'img/i04.jpg', pos: 'center 50%', title: 'Teaching at Broward Caregivers Day', caption: 'Presenting how to tell when a sudden change is medical, not behavioral. The slide footer shows the presenting partners. September 2026.', alt: 'A presentation slide titled When Sudden Change Is Medical, Not Behavioral, with the presenter at the left holding a microphone.' },
+{ id: 'p28', cat: 'talks', src: 'img/i04.jpg', pos: 'center 35%', title: 'Speaking at a community luncheon', caption: 'Speaking to community members at the Chabad Russian Center in Sunny Isles. October 2026.', alt: 'Dr. Ilyayev speaking into a microphone at a podium in front of a seated audience.' }
+];
+
+var state={filter:'all',openId:null};
+var chipsEl=document.getElementById('chips'), gridEl=document.getElementById('grid'), countEl=document.getElementById('count');
+var lb=document.getElementById('lightbox');
+var order=[['all','All'],['talks',labels.talks],['caregiver',labels.caregiver],['conf',labels.conf],['advocacy',labels.advocacy],['partners',labels.partners]];
+var base='font-family:inherit;font-size:17px;font-weight:600;min-height:44px;padding:10px 22px;border-radius:999px;cursor:pointer;';
+var on='background:#5B2A8C;color:#FFFFFF;border:2px solid #5B2A8C';
+var off='background:#FFFFFF;color:#2A1544;border:2px solid #8E72AD';
+function shown(){return all.filter(function(p){return state.filter==='all'||p.cat===state.filter;});}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+function render(){
+  chipsEl.innerHTML='';
+  order.forEach(function(c){
+    var b=document.createElement('button'); b.type='button'; b.textContent=c[1];
+    b.setAttribute('aria-pressed', state.filter===c[0]?'true':'false');
+    b.style.cssText=base+(state.filter===c[0]?on:off);
+    b.addEventListener('click',function(){state.filter=c[0];state.openId=null;render();closeLb();});
+    chipsEl.appendChild(b);
+  });
+  var list=shown();
+  countEl.textContent='Showing '+list.length+(list.length===1?' photo':' photos')+'. Select a photo to see it larger.';
+  gridEl.innerHTML='';
+  list.forEach(function(p){
+    var card=document.createElement('div');
+    card.style.cssText='background:#FFFFFF;border:1px solid #DACBE8;border-radius:14px;overflow:hidden;display:flex;flex-direction:column';
+    card.innerHTML='<button type="button" aria-label="View larger: '+esc(p.title)+'" style="display:block;width:100%;padding:0;margin:0;border:0;background:#2A1544;cursor:pointer"><img src="'+p.src+'" alt="'+esc(p.alt)+'" loading="lazy" style="display:block;width:100%;aspect-ratio:4 / 3;object-fit:cover;object-position:'+p.pos+'"></button>'+
+    '<div style="padding:18px 20px 22px 20px"><div style="display:inline-block;font-size:14px;font-weight:700;letter-spacing:0.04em;color:#5B2A8C;background:#EEE5F6;padding:4px 10px;border-radius:999px;margin-bottom:10px">'+esc(labels[p.cat])+'</div>'+
+    '<div style="font-family:\'Source Serif 4\',Georgia,serif;font-weight:600;font-size:21px;line-height:1.3;color:#2A1544;margin-bottom:6px">'+esc(p.title)+'</div>'+
+    '<div style="font-size:16px;color:#54476A">'+esc(p.caption)+'</div></div>';
+    card.querySelector('button').addEventListener('click',function(){openLb(p.id);});
+    gridEl.appendChild(card);
+  });
+}
+function openLb(id){
+  var list=shown(); var i=list.findIndex(function(p){return p.id===id;}); if(i<0)return;
+  state.openId=id; var p=list[i];
+  document.getElementById('lb-img').src=p.src; document.getElementById('lb-img').alt=p.alt;
+  document.getElementById('lb-title').textContent=p.title; document.getElementById('lb-caption').textContent=p.caption;
+  lb.style.display='flex';
+}
+function closeLb(){state.openId=null;lb.style.display='none';}
+function step(d){
+  var list=shown(); var i=list.findIndex(function(p){return p.id===state.openId;}); if(i<0)return;
+  openLb(list[(i+d+list.length)%list.length].id);
+}
+document.getElementById('lb-prev').addEventListener('click',function(){step(-1);});
+document.getElementById('lb-next').addEventListener('click',function(){step(1);});
+document.getElementById('lb-close').addEventListener('click',closeLb);
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+document.addEventListener('keydown',function(e){
+  if(lb.style.display==='none')return;
+  if(e.key==='Escape')closeLb(); if(e.key==='ArrowLeft')step(-1); if(e.key==='ArrowRight')step(1);
+});
+render();
+
+var homeEl=document.getElementById('view-home'), outEl=document.getElementById('view-outreach');
+function route(){
+  var h=location.hash;
+  var isOut=(h==='#outreach'||h.indexOf('#out-')===0);
+  homeEl.style.display=isOut?'none':'';
+  outEl.style.display=isOut?'':'none';
+  if(isOut){ if(h==='#outreach'){window.scrollTo(0,0);} else {var t=document.getElementById(h.slice(1)); if(t)t.scrollIntoView();} }
+  else if(h){var el=document.getElementById(h.slice(1)); if(el)el.scrollIntoView();}
+  else {window.scrollTo(0,0);}
+}
+window.addEventListener('hashchange',route);
+route();
+})();
+</script>
+</body>
+</html>
