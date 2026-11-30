@@ -489,7 +489,7 @@ SEE README.md FOR THE LAUNCH CHECKLIST (placeholders, contact form, privacy page
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <label for="req-phone" style="font-weight: 700; color: #2A1544">Phone number</label>
-<input id="req-phone" name="Phone Number" type="tel" required autocomplete="tel" placeholder="(954) 555-0123" style="font-size: 18px; padding: 12px 14px; border: 2px solid #8E72AD; border-radius: 8px; min-height: 24px; background: #FFFFFF; color: #3D3050">
+<input id="req-phone" name="Phone Number" type="tel" inputmode="tel" maxlength="14" required autocomplete="tel" placeholder="(954) 555-0123" style="font-size: 18px; padding: 12px 14px; border: 2px solid #8E72AD; border-radius: 8px; min-height: 24px; background: #FFFFFF; color: #3D3050">
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <label for="req-time" style="font-weight: 700; color: #2A1544">Best time to call</label>
@@ -749,47 +749,70 @@ route();
 (function(){
   var form = document.getElementById('eval-form');
   if (!form) return;
+  var nameInput = document.getElementById('req-name');
+  var phoneInput = document.getElementById('req-phone');
+  var timeInput = document.getElementById('req-time');
   var btn = document.getElementById('eval-submit');
   var status = document.getElementById('eval-status');
+
+  function formatUSPhone(val) {
+    var d = String(val || '').replace(/\D/g, '').slice(0, 10);
+    if (d.length === 0) return '';
+    if (d.length <= 3) return '(' + d;
+    if (d.length <= 6) return '(' + d.slice(0, 3) + ') ' + d.slice(3);
+    return '(' + d.slice(0, 3) + ') ' + d.slice(3, 6) + '-' + d.slice(6, 10);
+  }
+
+  phoneInput.addEventListener('input', function() {
+    phoneInput.value = formatUSPhone(phoneInput.value);
+  });
+
   form.addEventListener('submit', async function(e) {
     e.preventDefault();
-    var name = (document.getElementById('req-name').value || '').trim();
-    var phone = (document.getElementById('req-phone').value || '').trim();
-    var bestTime = (document.getElementById('req-time').value || '').trim() || 'Anytime';
-    if (!name || !phone) {
+    var name = (nameInput.value || '').trim();
+    var digits = (phoneInput.value || '').replace(/\D/g, '');
+    var bestTime = (timeInput.value || '').trim() || 'Anytime';
+
+    if (!name) {
       status.style.display = 'block';
       status.style.background = '#FDECEC';
       status.style.color = '#7A1C1C';
-      status.textContent = 'Please enter your name and phone number so our team can call you back.';
+      status.textContent = 'Please enter your name.';
+      nameInput.focus();
       return;
     }
+    if (digits.length !== 10) {
+      status.style.display = 'block';
+      status.style.background = '#FDECEC';
+      status.style.color = '#7A1C1C';
+      status.textContent = 'Please enter a valid 10-digit US phone number, e.g. (954) 555-0123.';
+      phoneInput.focus();
+      return;
+    }
+    var formattedPhone = formatUSPhone(digits);
+    phoneInput.value = formattedPhone;
+
     btn.disabled = true;
     btn.textContent = 'Sending...';
     status.style.display = 'none';
     try {
-      var res = await fetch('https://formsubmit.co/ajax/dr.erik@medbetterhealth.org', {
+      var res = await fetch('https://swb-requests.sites.tab.bot/api/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({
-          Name: name,
-          'Phone Number': phone,
-          'Best Time to Call': bestTime,
-          _subject: 'New Evaluation Request — SWBrowardMDC.org',
-          _template: 'table',
-          _captcha: 'false'
-        })
+        body: JSON.stringify({ name: name, phone: formattedPhone, bestTime: bestTime })
       });
-      if (!res.ok) throw new Error('HTTP ' + res.status);
+      var data = await res.json();
+      if (!res.ok || !data.ok) throw new Error(data.error || 'Submission failed');
       form.reset();
       status.style.display = 'block';
       status.style.background = '#E8F5EC';
       status.style.color = '#1B5E20';
-      status.textContent = 'Thank you! Your request has been sent to our team. We will call you back soon.';
+      status.textContent = 'Thank you! Your request has been received — our team will call you at ' + formattedPhone + ' soon.';
     } catch (err) {
       status.style.display = 'block';
       status.style.background = '#FDECEC';
       status.style.color = '#7A1C1C';
-      status.textContent = 'Could not send right now — please email dr.erik@medbetterhealth.org directly.';
+      status.textContent = err.message || 'Could not send right now — please try again.';
     } finally {
       btn.disabled = false;
       btn.textContent = 'Send My Request';
