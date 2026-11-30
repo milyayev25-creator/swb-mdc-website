@@ -5,7 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SouthWest Broward Memory Disorder Clinic</title>
 <meta name="description" content="SouthWest Broward Memory Disorder Clinic: memory evaluations, caregiver support, education and research for families in South and West Broward County, Florida.">
-<link rel="icon" href="img/i01.svg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://swbrowardmdc.org/">
+<meta property="og:title" content="SouthWest Broward Memory Disorder Clinic">
+<meta property="og:description" content="Memory evaluations, caregiver support, education and research for families in South and West Broward County, Florida.">
+<meta property="og:image" content="https://swbrowardmdc.org/images/building-planned.jpg">
+<link rel="canonical" href="https://swbrowardmdc.org/">
+<link rel="icon" href="images/logo/swb-mdc-logo-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@500;600&display=swap" rel="stylesheet">
 <style>
@@ -16,36 +22,21 @@ a{color:#5B2A8C}a:hover{color:#3F1A63}
 img{max-width:100%}
 input{font-family:inherit}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #F2B84B;outline-offset:2px}
+#compare:focus-within{outline:3px solid #F2B84B;outline-offset:3px}
 </style>
 </head>
 <body>
 <!--
 DEVELOPER NOTES  SouthWest Broward Memory Disorder Clinic, Inc.  (swbrowardmdc.org)
 
-WHAT THIS FILE IS
-A complete, self-contained, two view website in one HTML file. All images are embedded, so no other files are needed.
-  View 1, Home: the default view (all main sections).
-  View 2, Outreach: shown when the address ends in #outreach (the menu links to it). A filterable photo gallery with a lightbox.
-Everything uses plain HTML, inline CSS and a small amount of vanilla JavaScript at the bottom. There are no frameworks.
-Fonts (Source Serif 4, Source Sans 3) load from Google Fonts; the page falls back to Georgia and system fonts if offline.
+A static website: plain HTML, inline CSS and a small amount of vanilla JavaScript at the bottom of this file.
+No build step and no frameworks. Open index.html in a browser to preview it. Keep the images and docs folders next to it.
 
-TO DO BEFORE LAUNCH
-1. Replace every bracketed placeholder: [PHONE NUMBER], [STREET ADDRESS], [CITY], [ZIP], [DATE], [DAYS AND HOURS],
-   [VIDEO: Caregivers Day] and its description.
-2. The contact form is a visual mock only. It does not send anything. Connect it to a HIPAA compliant form vendor with a
-   Business Associate Agreement, and ask only for name, phone and best time to call. Do not collect medical details.
-3. Add the pages linked from the Important notices section: Notice of Privacy Practices, website privacy policy,
-   nondiscrimination notice with language assistance, and accessibility statement.
-4. Turn off third party ad tracking pixels on any page with appointment or health content.
-5. Split the Outreach view into its own page (outreach.html) if preferred, and change the "#outreach" links.
-6. Photos may need a photographer credit or permission, and every recognizable person should have agreed to appear.
-7. Designation wording: until the clinic is formally designated, do NOT say it is state designated, funded or sponsored
-   by the Florida Department of Elder Affairs. The attorney (Alan Cohn) should approve all designation, sponsorship,
-   privacy and disclaimer language before launch.
-8. Optional: translate to Spanish and Haitian Creole; run a WCAG 2.2 AA accessibility audit.
+TWO VIEWS IN ONE FILE
+  Home (default). Outreach gallery: shown when the address ends in #outreach (the menu links to it).
+  Split Outreach into its own page if you prefer and change the "#outreach" links.
 
-BRAND
-Purple palette: #2A1544 (deep), #5B2A8C (primary), #EEE5F6 (light), #F7F3FA (page), gold accent in the logo #F2B84B.
+SEE README.md FOR THE LAUNCH CHECKLIST (placeholders, contact form, privacy pages, domain and hosting).
 -->
 
 <div id="view-home">
@@ -63,7 +54,7 @@ Purple palette: #2A1544 (deep), #5B2A8C (primary), #EEE5F6 (light), #F7F3FA (pag
 <div style="background: #FFFFFF; border-bottom: 1px solid #DACBE8">
 <div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
 <a href="#top" aria-label="SouthWest Broward Memory Disorder Clinic, home" style="display: block; text-decoration: none">
-<img src="img/i01.svg" alt="SouthWest Broward Memory Disorder Clinic logo" style="display: block; height: 64px; width: auto; max-width: 100%">
+<img src="images/logo/swb-mdc-logo-horizontal.svg" alt="SouthWest Broward Memory Disorder Clinic logo" style="display: block; height: 64px; width: auto; max-width: 100%">
 </a>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 17px; font-weight: 600">
 <a href="#services" style="color: #2A1544; text-decoration: none; padding: 10px 12px">Services</a>
@@ -227,6 +218,38 @@ Purple palette: #2A1544 (deep), #5B2A8C (primary), #EEE5F6 (light), #F7F3FA (pag
 </div>
 </div>
 
+<!-- The need in Broward -->
+<div id="need" style="background: #F7F3FA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 340px; min-width: 0; max-width: 460px">
+<a href="docs/SouthWest_Broward_MDC_Case_for_Need.pdf" target="_blank" rel="noopener" aria-label="Open the white paper, The Case for Southwest Broward, as a PDF" style="display: block; text-decoration: none">
+<img src="images/whitepaper-cover.jpg" alt="Cover of the white paper: Introduction of the New SouthWest Broward Memory Disorder Clinic" style="display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid #DACBE8; box-shadow: 0 16px 40px rgba(42, 21, 68, 0.22)">
+</a>
+</div>
+<div style="flex: 1 1 520px; min-width: 0">
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">THE NEED IN BROWARD</div>
+<h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #2A1544; margin: 12px 0 16px 0">More than 42,000 neighbors are living with Alzheimer's disease. Broward has one state memory clinic.</h2>
+<p style="margin: 0 0 28px 0">Our white paper was prepared for the Florida Legislature, the Department of Elder Affairs and the Alzheimer's Disease Advisory Committee. It explains why South and West Broward families need a memory disorder clinic closer to home.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 12px">
+<div style="flex: 1 1 200px; min-width: 0; background: #2A1544; color: #FFFFFF; border-radius: 14px; padding: 20px 22px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.1; color: #F2B84B">42,194</div>
+<div style="font-size: 16px; margin-top: 6px">Broward residents with probable Alzheimer's, the third highest of Florida's 67 counties</div>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; background: #5B2A8C; color: #FFFFFF; border-radius: 14px; padding: 20px 22px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.1; color: #F2B84B">1</div>
+<div style="font-size: 16px; margin-top: 6px">state memory clinic, in the far northeast corner of a county 50 miles wide</div>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; background: #FFFFFF; border: 1px solid #DACBE8; color: #3D3050; border-radius: 14px; padding: 20px 22px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.1; color: #5B2A8C">5 vs 19</div>
+<div style="font-size: 16px; margin-top: 6px">new patients evaluated per 1,000 people with probable Alzheimer's, Broward compared with the Florida average</div>
+</div>
+</div>
+<p style="margin: 0 0 24px 0; font-size: 14px; color: #54476A">Source: Florida Department of Elder Affairs, Florida Memory Disorder Clinics and Brain Bank, State Fiscal Year 2024 Report.</p>
+<a href="docs/SouthWest_Broward_MDC_Case_for_Need.pdf" target="_blank" rel="noopener" style="display: inline-block; background: #5B2A8C; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 15px 28px; border-radius: 8px; font-size: 19px">Read the white paper (PDF)</a>
+</div>
+</div>
+</div>
+
 <!-- Caregivers -->
 <div id="caregivers" style="background: #2A1544; color: #FFFFFF">
 <div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; gap: 48px">
@@ -297,28 +320,28 @@ Purple palette: #2A1544 (deep), #5B2A8C (primary), #EEE5F6 (light), #F7F3FA (pag
 <div style="display: flex; flex-wrap: wrap; gap: 24px">
 
 <div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
-<img src="img/i02.jpg" alt="Portrait of Dr. Erik Ilyayev" style="display: block; width: 200px; height: 200px; border-radius: 100px; object-fit: cover; margin-bottom: 16px">
+<img src="images/team/erik-ilyayev.jpg" alt="Portrait of Dr. Erik Ilyayev" style="display: block; width: 200px; height: 200px; border-radius: 100px; object-fit: cover; margin-bottom: 16px">
 <div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544">Erik Ilyayev, MD</div>
 <div style="font-weight: 700; color: #5B2A8C; margin: 2px 0 12px 0">President, Board of Directors</div>
 <p style="margin: 0">A physician and Certified Dementia Practitioner who has practiced since 2012. Dr. Ilyayev serves on the board of the Alzheimer's Association Southeast Florida Chapter, and speaks and publishes on dementia care.</p>
 </div>
 
 <div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
-<img src="img/i02.jpg" alt="Portrait of Dr. Naushira Pandya" style="display: block; width: 200px; height: 200px; border-radius: 100px; object-fit: cover; margin-bottom: 16px">
+<img src="images/team/naushira-pandya.jpg" alt="Portrait of Dr. Naushira Pandya" style="display: block; width: 200px; height: 200px; border-radius: 100px; object-fit: cover; margin-bottom: 16px">
 <div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544">Naushira Pandya, MD</div>
 <div style="font-weight: 700; color: #5B2A8C; margin: 2px 0 12px 0">Board of Directors</div>
 <p style="margin: 0">Professor and Chair of the Department of Geriatrics at Nova Southeastern University and a past president of AMDA, the Society for Post Acute and Long Term Care Medicine. Board certified in internal medicine, geriatrics, and endocrinology and metabolism, she teaches students, residents and fellows and maintains an active clinical practice.</p>
 </div>
 
 <div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
-<img src="img/i02.jpg" alt="Portrait of Sarah Simani" style="display: block; width: 200px; height: 200px; border-radius: 100px; object-fit: cover; margin-bottom: 16px">
+<img src="images/team/sarah-simani.jpg" alt="Portrait of Sarah Simani" style="display: block; width: 200px; height: 200px; border-radius: 100px; object-fit: cover; margin-bottom: 16px">
 <div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544">Sarah Simani, Esq.</div>
 <div style="font-weight: 700; color: #5B2A8C; margin: 2px 0 12px 0">Board of Directors</div>
 <p style="margin: 0">An attorney in Boca Raton, Florida, whose practice focuses on estate planning, probate, trust administration and guardianship. She helps families plan for incapacity and brings that experience to the clinic's board.</p>
 </div>
 
 <div style="flex: 1 1 340px; min-width: 0; background: #F7F3FA; border: 1px solid #DACBE8; border-radius: 14px; padding: 28px">
-<img src="img/i02.jpg" alt="Portrait of Inessa Kalantarova" style="display: block; width: 200px; height: 200px; border-radius: 100px; object-fit: cover; margin-bottom: 16px">
+<img src="images/team/inessa-kalantarova.jpg" alt="Portrait of Inessa Kalantarova" style="display: block; width: 200px; height: 200px; border-radius: 100px; object-fit: cover; margin-bottom: 16px">
 <div style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; color: #2A1544">Inessa Kalantarova</div>
 <div style="font-weight: 700; color: #5B2A8C; margin: 2px 0 12px 0">Secretary</div>
 <p style="margin: 0">Keeps the clinic's official records and meeting minutes. Inessa brings more than a decade of experience in healthcare coordination, including leading a team of liaisons who coordinated care for more than 1,000 patients with labs, imaging, hospitals and long term care providers.</p>
@@ -408,14 +431,25 @@ Purple palette: #2A1544 (deep), #5B2A8C (primary), #EEE5F6 (light), #F7F3FA (pag
 <div style="flex: 1 1 540px; min-width: 0; position: relative; padding: 0 0 24px 24px">
 <div aria-hidden="true" style="position: absolute; left: 0; bottom: 0; width: 82%; height: 82%; background: #EEE5F6; border-radius: 20px"></div>
 <div style="position: relative">
-<img src="img/i03.jpg" alt="Exterior of the future clinic building, a single story white building with several entrance doors and windows, seen from the street with trees behind it" style="display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid #DACBE8; box-shadow: 0 12px 32px rgba(42, 21, 68, 0.18)">
-<div style="position: absolute; top: 16px; left: 16px; background: #5B2A8C; color: #FFFFFF; font-weight: 700; font-size: 15px; letter-spacing: 0.08em; padding: 8px 16px; border-radius: 999px">FUTURE HOME</div>
+<div id="compare" style="position: relative; aspect-ratio: 1600 / 858; overflow: hidden; border-radius: 16px; border: 1px solid #DACBE8; box-shadow: 0 12px 32px rgba(42, 21, 68, 0.18); background: #2A1544; user-select: none">
+<img src="images/building-today.jpg" alt="The building today: a single story white building with several entrance doors and windows, seen from the street" draggable="false" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<img src="images/building-planned.jpg" alt="Concept rendering of the planned design: the same building with stone columns, glass storefront entrances, palm trees, evening lighting and the SouthWest Broward Memory Disorder Clinic sign" draggable="false" id="cmp-after" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block; clip-path: inset(0 100% 0 0)">
+<div aria-hidden="true" id="cmp-line" style="position: absolute; top: 0; bottom: 0; width: 3px; background: #FFFFFF; box-shadow: 0 0 10px rgba(0, 0, 0, 0.45); left: clamp(0px, calc(0% - 1.5px), calc(100% - 3px))"></div>
+<div aria-hidden="true" id="cmp-handle" style="position: absolute; top: 50%; width: 52px; height: 52px; border-radius: 26px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4); display: flex; align-items: center; justify-content: center; margin-top: -26px; left: clamp(0px, calc(0% - 26px), calc(100% - 52px))">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5B2A8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+</div>
+<div id="cmp-today" style="position: absolute; top: 14px; color: #FFFFFF; font-weight: 700; font-size: 14px; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 999px; pointer-events: none; transition: opacity 0.15s; right: 14px; background: rgba(42, 21, 68, 0.88); opacity: 1">TODAY</div>
+<div id="cmp-planned" style="position: absolute; top: 14px; color: #FFFFFF; font-weight: 700; font-size: 14px; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 999px; pointer-events: none; transition: opacity 0.15s; left: 14px; background: rgba(91, 42, 140, 0.92); opacity: 0">PLANNED DESIGN</div>
+<div aria-hidden="true" id="cmp-hint" style="position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: rgba(255, 255, 255, 0.94); color: #2A1544; font-weight: 700; font-size: 15px; padding: 8px 16px; border-radius: 999px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); pointer-events: none; white-space: nowrap; transition: opacity 0.2s; opacity: 1">Drag to the right to see the planned design</div>
+<input type="range" min="0" max="100" step="1" value="0" id="cmp-range" aria-label="Slide to compare the building today with the planned design" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize">
+</div>
+<p style="margin: 12px 0 0 0; font-size: 15px; color: #54476A">Drag the slider from left to right to reveal the planned design, a concept rendering. The final design may differ.</p>
 </div>
 </div>
 <div style="flex: 1 1 380px; min-width: 0">
 <div style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; color: #5B2A8C">COMING SOON</div>
 <h2 style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 38px; line-height: 1.2; color: #2A1544; margin: 12px 0 16px 0">The future home of SouthWest Broward Memory Disorder Clinic</h2>
-<p style="margin: 0 0 20px 0">This building was recently purchased and is being prepared to become the clinic's home. It will bring memory evaluations, caregiver classes, support groups and professional education together in one welcoming place, close to the families of South and West Broward.</p>
+<p style="margin: 0 0 20px 0">This building was recently purchased and is being prepared to become the clinic's home. Slide to see it today and our concept for what it will become: memory evaluations, caregiver classes, support groups and professional education together in one welcoming place, close to the families of South and West Broward.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px">
 <span style="background: #EEE5F6; color: #2A1544; font-weight: 600; font-size: 16px; padding: 8px 16px; border-radius: 999px">Memory evaluations</span>
 <span style="background: #EEE5F6; color: #2A1544; font-weight: 600; font-size: 16px; padding: 8px 16px; border-radius: 999px">Caregiver training</span>
@@ -472,9 +506,9 @@ Purple palette: #2A1544 (deep), #5B2A8C (primary), #EEE5F6 (light), #F7F3FA (pag
 <div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Designation status</div>SouthWest Broward Memory Disorder Clinic, Inc. is an independent Florida nonprofit organization working toward designation as a Memory Disorder Clinic under Sections 430.501 through 430.504, Florida Statutes. We are not currently designated, funded or sponsored by the State of Florida Department of Elder Affairs.</div>
 <div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Medical disclaimer</div>Information on this site is for general education and is not medical advice, diagnosis or treatment. It cannot replace an evaluation by a qualified clinician.</div>
 <div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Emergencies</div>This website and its forms are not monitored for emergencies. For a medical emergency, call 911. If someone with dementia is missing, call 911 and ask about a Silver Alert. For a mental health crisis, call or text 988.</div>
-<div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Privacy and HIPAA</div>[Notice of Privacy Practices and website privacy policy to be posted before launch.] Please do not send medical information through this site.</div>
-<div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Nondiscrimination</div>[Nondiscrimination notice and language assistance information to be posted before launch.]</div>
-<div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Accessibility</div>We want this site to work for everyone. If you have trouble using any part of it, call [PHONE NUMBER] and we will help.</div>
+<div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Privacy and HIPAA</div>Read our draft <a href="privacy-practices.html">Notice of Privacy Practices</a> and <a href="privacy-policy.html">Website Privacy Policy</a> (subject to counsel review before opening). Please do not send medical information through this site.</div>
+<div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Nondiscrimination</div>Read our draft <a href="nondiscrimination.html">Nondiscrimination Notice &amp; Language Assistance</a> (Español &middot; Kreyòl Ayisyen).</div>
+<div style="flex: 1 1 320px; min-width: 0"><div style="font-weight: 700; color: #2A1544">Accessibility</div>We want this site to work for everyone. If you have trouble using any part of it, call [PHONE NUMBER] and we will help, or view our <a href="accessibility.html">Accessibility Statement</a>.</div>
 </div>
 </div>
 </div>
@@ -483,7 +517,7 @@ Purple palette: #2A1544 (deep), #5B2A8C (primary), #EEE5F6 (light), #F7F3FA (pag
 <div style="background: #2F1750; color: #EFE6F7">
 <div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; font-size: 16px">
 <div style="flex: 1 1 100%; padding-bottom: 8px">
-<img src="img/i01.svg" alt="SouthWest Broward Memory Disorder Clinic logo" style="display: block; height: 64px; width: auto; max-width: 100%">
+<img src="images/logo/swb-mdc-logo-horizontal-white.svg" alt="SouthWest Broward Memory Disorder Clinic logo" style="display: block; height: 64px; width: auto; max-width: 100%">
 </div>
 <span>© 2026 SouthWest Broward Memory Disorder Clinic, Inc. swbrowardmdc.org</span>
 <span style="display: flex; flex-wrap: wrap; gap: 4px 20px">
@@ -512,7 +546,7 @@ Purple palette: #2A1544 (deep), #5B2A8C (primary), #EEE5F6 (light), #F7F3FA (pag
 <div style="background: #FFFFFF; border-bottom: 1px solid #DACBE8">
 <div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
 <a href="#top" aria-label="SouthWest Broward Memory Disorder Clinic, home" style="display: block; text-decoration: none">
-<img src="img/i01.svg" alt="SouthWest Broward Memory Disorder Clinic logo" style="display: block; height: 64px; width: auto; max-width: 100%">
+<img src="images/logo/swb-mdc-logo-horizontal.svg" alt="SouthWest Broward Memory Disorder Clinic logo" style="display: block; height: 64px; width: auto; max-width: 100%">
 </a>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 17px; font-weight: 600">
 <a href="#top" style="color: #2A1544; text-decoration: none; padding: 10px 12px">Home</a>
@@ -560,7 +594,7 @@ Purple palette: #2A1544 (deep), #5B2A8C (primary), #EEE5F6 (light), #F7F3FA (pag
 <div style="background: #2F1750; color: #EFE6F7">
 <div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px; display: flex; flex-wrap: wrap; gap: 24px 40px; font-size: 16px; line-height: 1.6">
 <div style="flex: 1 1 100%">
-<img src="img/i01.svg" alt="SouthWest Broward Memory Disorder Clinic logo" style="display: block; height: 56px; width: auto; max-width: 100%">
+<img src="images/logo/swb-mdc-logo-horizontal-white.svg" alt="SouthWest Broward Memory Disorder Clinic logo" style="display: block; height: 56px; width: auto; max-width: 100%">
 </div>
 <div style="flex: 1 1 520px; min-width: 0">SouthWest Broward Memory Disorder Clinic, Inc. is an independent Florida nonprofit organization working toward designation as a Memory Disorder Clinic under Sections 430.501 through 430.504, Florida Statutes. We are not currently designated, funded or sponsored by the State of Florida Department of Elder Affairs. Photos on this page show outreach led by Dr. Ilyayev and partners before the clinic was formed.</div>
 <div style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
@@ -591,36 +625,54 @@ Purple palette: #2A1544 (deep), #5B2A8C (primary), #EEE5F6 (light), #F7F3FA (pag
 (function(){
 const labels = { talks: 'Community Talks', caregiver: 'Caregiver Education', conf: 'Conferences and Panels', advocacy: 'Advocacy', partners: 'Partners and Events' };
 const all = [
-{ id: 'p01', cat: 'conf', src: 'img/i04.jpg', pos: 'center', title: 'Panel discussion at an innovation event', caption: 'Dr. Ilyayev speaking on a panel with fellow speakers. 2023.', alt: 'Dr. Ilyayev speaking into a microphone on a stage, seated next to two other panelists.' },
-{ id: 'p02', cat: 'conf', src: 'img/i04.jpg', pos: 'center', title: 'Speaker, Florida Innovation Conference', caption: 'Growth Company Spotlight panel at the conference in Lake Buena Vista. November 19, 2024.', alt: 'Conference graphic announcing Dr. Ilyayev as a speaker at the Florida Innovation Conference.' },
-{ id: 'p03', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 55%', title: 'At the Florida Capitol', caption: 'Visiting the Florida Capitol in Tallahassee. February 2025.', alt: 'Dr. Ilyayev standing in front of the Florida Capitol sign.' },
-{ id: 'p04', cat: 'talks', src: 'img/i04.jpg', pos: 'center 35%', title: 'Speaking with older adults', caption: 'Talking with community members at a gathering. October 2025.', alt: 'Dr. Ilyayev standing and speaking to a seated group of older adults in a restaurant.' },
-{ id: 'p05', cat: 'talks', src: 'img/i04.jpg', pos: 'center 35%', title: 'Answering questions from the audience', caption: 'Sharing information with a group of older adults. October 2025.', alt: 'Dr. Ilyayev gesturing while speaking to an audience seated in front of him.' },
-{ id: 'p06', cat: 'conf', src: 'img/i04.jpg', pos: 'center 40%', title: 'Joining the discussion', caption: 'Taking part in a panel question and answer session. November 2025.', alt: 'Dr. Ilyayev speaking into a microphone during a discussion.' },
-{ id: 'p07', cat: 'conf', src: 'img/i04.jpg', pos: 'center 35%', title: 'Speaking at a conference', caption: 'Sharing a perspective with fellow attendees. November 2025.', alt: 'Dr. Ilyayev holding a microphone and gesturing as he speaks.' },
-{ id: 'p08', cat: 'talks', src: 'img/i04.jpg', pos: 'center 35%', title: 'Presenting to a community audience', caption: 'Presenting to a group of older adults. November 2025.', alt: 'Dr. Ilyayev presenting in front of a screen to a seated audience of older adults.' },
-{ id: 'p09', cat: 'conf', src: 'img/i04.jpg', pos: 'center 30%', title: 'BioFlorida event', caption: 'Dr. Ilyayev at a BioFlorida innovation event. December 2025.', alt: 'Dr. Ilyayev smiling in front of a stage with event screens behind him.' },
-{ id: 'p10', cat: 'talks', src: 'img/i04.jpg', pos: 'center 30%', title: 'Visiting with community members', caption: 'Meeting with two older community members over coffee. January 2026.', alt: 'Dr. Ilyayev standing behind two seated older women at a cafe, all smiling.' },
-{ id: 'p11', cat: 'partners', src: 'img/i04.jpg', pos: 'center 35%', title: 'Working meeting', caption: 'In a working session with a colleague. February 2026.', alt: 'Dr. Ilyayev speaking in a meeting room while a woman seated beside him smiles.' },
-{ id: 'p12', cat: 'partners', src: 'img/i04.jpg', pos: 'center 35%', title: 'Alzheimer\u2019s Association Sunshine Gala', caption: 'Attending the Alzheimer\u2019s Association Sunshine Gala. April 11, 2026.', alt: 'Dr. Ilyayev posing with six other guests at a purple lit gala.' },
-{ id: 'p13', cat: 'partners', src: 'img/i04.jpg', pos: 'center 40%', title: 'Walk to End Alzheimer\u2019s planning', caption: 'Meeting with community partners for the Walk to End Alzheimer\u2019s in Broward. May 2026.', alt: 'Seven people seated around a conference table with Walk to End Alzheimer\u2019s flyers in front of them.' },
-{ id: 'p14', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 55%', title: 'Advocating in Washington', caption: 'Visiting the U.S. Capitol as an Alzheimer\u2019s advocate. June 2026.', alt: 'Dr. Ilyayev wearing a purple sash in front of the U.S. Capitol.' },
-{ id: 'p15', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 50%', title: 'With fellow advocates at the Capitol', caption: 'Standing with other advocates in Washington. June 2026.', alt: 'Dr. Ilyayev taking a selfie with two other advocates in purple sashes in front of the U.S. Capitol.' },
-{ id: 'p16', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 55%', title: 'Advocacy Forum group photo', caption: 'Joining fellow advocates for a group photo at the Alzheimer\u2019s Association Advocacy Forum. June 2026.', alt: 'Dr. Ilyayev taking a selfie in front of a large group of advocates wearing purple sashes.' },
-{ id: 'p17', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 40%', title: 'Standing with fellow advocates', caption: 'With Florida advocates at the Advocacy Forum in Washington. June 2026.', alt: 'Dr. Ilyayev taking a selfie with two fellow advocates wearing purple sashes, with a crowd behind them.' },
-{ id: 'p18', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 50%', title: 'Florida advocates at the Capitol', caption: 'Standing with fellow advocates in front of the U.S. Capitol. June 2026.', alt: 'Seven advocates in purple posing in front of the U.S. Capitol with a beagle.' },
-{ id: 'p19', cat: 'advocacy', src: 'img/i04.jpg', pos: 'center 40%', title: 'On Capitol Hill', caption: 'Visiting a congressional office on Capitol Hill with Florida advocates. June 2026.', alt: 'Nine advocates in purple sashes posing with a staff member outside a congressional office, one holding a beagle.' },
-{ id: 'p20', cat: 'conf', src: 'img/i04.jpg', pos: 'center 38%', title: 'Speaking at the Florida Geriatrics Society', caption: 'Presenting at a Florida Geriatrics Society meeting. June 2026.', alt: 'Dr. Ilyayev speaking on a stage in front of a large screen showing his portrait.' },
-{ id: 'p21', cat: 'partners', src: 'img/i04.jpg', pos: 'center 50%', title: 'Gathering of healthcare professionals', caption: 'Group photo with fellow attendees at a professional meeting. June 2026.', alt: 'About thirty people posing for a group photo in a bright meeting room with an ocean view.' },
-{ id: 'p22', cat: 'partners', src: 'img/i04.jpg', pos: 'center 30%', title: 'Community partner open house', caption: 'Talking with a guest at a home care agency open house with a display on the GUIDE dementia care model. June 2026.', alt: 'Dr. Ilyayev in a pink blazer talking with a man in a blue suit in front of display tables.' },
-{ id: 'p23', cat: 'partners', src: 'img/i04.jpg', pos: 'center 35%', title: 'Greeting community members', caption: 'Greeting guests at a community luncheon. June 2026.', alt: 'Dr. Ilyayev in a blue striped suit greeting an older man at a luncheon.' },
-{ id: 'p24', cat: 'partners', src: 'img/i04.jpg', pos: 'center 30%', title: 'Networking with care providers', caption: 'Talking with an attendee at a networking event. June 2026.', alt: 'Dr. Ilyayev in a blue striped suit talking with a woman holding a card, with other guests behind them.' },
-{ id: 'p25', cat: 'caregiver', src: 'img/i04.jpg', pos: 'center 35%', title: 'Caregiver workshop', caption: 'A working session at a caregiver workshop with partners. July 2026.', alt: 'Dr. Ilyayev standing beside a conference table with seven people seated around it.' },
-{ id: 'p26', cat: 'caregiver', src: 'img/i04.jpg', pos: 'center 40%', title: 'Resource table at Broward Caregivers Day', caption: 'Sharing brain health and dementia resources at Broward Caregivers Day. September 2026.', alt: 'Dr. Ilyayev and four others standing behind a purple table of dementia information brochures.' },
-{ id: 'p27', cat: 'caregiver', src: 'img/i04.jpg', pos: 'center 50%', title: 'Teaching at Broward Caregivers Day', caption: 'Presenting how to tell when a sudden change is medical, not behavioral. The slide footer shows the presenting partners. September 2026.', alt: 'A presentation slide titled When Sudden Change Is Medical, Not Behavioral, with the presenter at the left holding a microphone.' },
-{ id: 'p28', cat: 'talks', src: 'img/i04.jpg', pos: 'center 35%', title: 'Speaking at a community luncheon', caption: 'Speaking to community members at the Chabad Russian Center in Sunny Isles. October 2026.', alt: 'Dr. Ilyayev speaking into a microphone at a podium in front of a seated audience.' }
+{ id: 'p01', cat: 'conf', src: 'images/outreach/2023-11-19_post139_photo3.jpg', pos: 'center', title: 'Panel discussion at an innovation event', caption: 'Dr. Ilyayev speaking on a panel with fellow speakers. 2023.', alt: 'Dr. Ilyayev speaking into a microphone on a stage, seated next to two other panelists.' },
+{ id: 'p02', cat: 'conf', src: 'images/outreach/2024-11-18_post114_photo1.jpg', pos: 'center', title: 'Speaker, Florida Innovation Conference', caption: 'Growth Company Spotlight panel at the conference in Lake Buena Vista. November 19, 2024.', alt: 'Conference graphic announcing Dr. Ilyayev as a speaker at the Florida Innovation Conference.' },
+{ id: 'p03', cat: 'advocacy', src: 'images/outreach/2025-02-12_post095_photo1.jpg', pos: 'center 55%', title: 'At the Florida Capitol', caption: 'Visiting the Florida Capitol in Tallahassee. February 2025.', alt: 'Dr. Ilyayev standing in front of the Florida Capitol sign.' },
+{ id: 'p04', cat: 'talks', src: 'images/outreach/2025-10-22_post063_photo1.jpg', pos: 'center 35%', title: 'Speaking with older adults', caption: 'Talking with community members at a gathering. October 2025.', alt: 'Dr. Ilyayev standing and speaking to a seated group of older adults in a restaurant.' },
+{ id: 'p05', cat: 'talks', src: 'images/outreach/2025-10-22_post063_photo4.jpg', pos: 'center 35%', title: 'Answering questions from the audience', caption: 'Sharing information with a group of older adults. October 2025.', alt: 'Dr. Ilyayev gesturing while speaking to an audience seated in front of him.' },
+{ id: 'p06', cat: 'conf', src: 'images/outreach/2025-11-07_post059_photo11.jpg', pos: 'center 40%', title: 'Joining the discussion', caption: 'Taking part in a panel question and answer session. November 2025.', alt: 'Dr. Ilyayev speaking into a microphone during a discussion.' },
+{ id: 'p07', cat: 'conf', src: 'images/outreach/2025-11-07_post059_photo15.jpg', pos: 'center 35%', title: 'Speaking at a conference', caption: 'Sharing a perspective with fellow attendees. November 2025.', alt: 'Dr. Ilyayev holding a microphone and gesturing as he speaks.' },
+{ id: 'p08', cat: 'talks', src: 'images/outreach/2025-11-10_post057_photo1.jpg', pos: 'center 35%', title: 'Presenting to a community audience', caption: 'Presenting to a group of older adults. November 2025.', alt: 'Dr. Ilyayev presenting in front of a screen to a seated audience of older adults.' },
+{ id: 'p09', cat: 'conf', src: 'images/outreach/2025-12-14_post050_photo7.jpg', pos: 'center 30%', title: 'BioFlorida event', caption: 'Dr. Ilyayev at a BioFlorida innovation event. December 2025.', alt: 'Dr. Ilyayev smiling in front of a stage with event screens behind him.' },
+{ id: 'p10', cat: 'talks', src: 'images/outreach/2026-01-23_post045_photo1.jpg', pos: 'center 30%', title: 'Visiting with community members', caption: 'Meeting with two older community members over coffee. January 2026.', alt: 'Dr. Ilyayev standing behind two seated older women at a cafe, all smiling.' },
+{ id: 'p11', cat: 'partners', src: 'images/outreach/2026-02-23_post037_photo2.jpg', pos: 'center 35%', title: 'Working meeting', caption: 'In a working session with a colleague. February 2026.', alt: 'Dr. Ilyayev speaking in a meeting room while a woman seated beside him smiles.' },
+{ id: 'p12', cat: 'partners', src: 'images/outreach/2026-04-12_post034_photo3.jpg', pos: 'center 35%', title: 'Alzheimer\u2019s Association Sunshine Gala', caption: 'Attending the Alzheimer\u2019s Association Sunshine Gala. April 11, 2026.', alt: 'Dr. Ilyayev posing with six other guests at a purple lit gala.' },
+{ id: 'p13', cat: 'partners', src: 'images/outreach/2026-05-08_post028_photo1.jpg', pos: 'center 40%', title: 'Walk to End Alzheimer\u2019s planning', caption: 'Meeting with community partners for the Walk to End Alzheimer\u2019s in Broward. May 2026.', alt: 'Seven people seated around a conference table with Walk to End Alzheimer\u2019s flyers in front of them.' },
+{ id: 'p14', cat: 'advocacy', src: 'images/outreach/2026-06-05_post025_photo1.jpg', pos: 'center 55%', title: 'Advocating in Washington', caption: 'Visiting the U.S. Capitol as an Alzheimer\u2019s advocate. June 2026.', alt: 'Dr. Ilyayev wearing a purple sash in front of the U.S. Capitol.' },
+{ id: 'p15', cat: 'advocacy', src: 'images/outreach/2026-06-05_post025_photo2.jpg', pos: 'center 50%', title: 'With fellow advocates at the Capitol', caption: 'Standing with other advocates in Washington. June 2026.', alt: 'Dr. Ilyayev taking a selfie with two other advocates in purple sashes in front of the U.S. Capitol.' },
+{ id: 'p16', cat: 'advocacy', src: 'images/outreach/2026-06-05_post025_photo3.jpg', pos: 'center 55%', title: 'Advocacy Forum group photo', caption: 'Joining fellow advocates for a group photo at the Alzheimer\u2019s Association Advocacy Forum. June 2026.', alt: 'Dr. Ilyayev taking a selfie in front of a large group of advocates wearing purple sashes.' },
+{ id: 'p17', cat: 'advocacy', src: 'images/outreach/2026-06-05_post025_photo5.jpg', pos: 'center 40%', title: 'Standing with fellow advocates', caption: 'With Florida advocates at the Advocacy Forum in Washington. June 2026.', alt: 'Dr. Ilyayev taking a selfie with two fellow advocates wearing purple sashes, with a crowd behind them.' },
+{ id: 'p18', cat: 'advocacy', src: 'images/outreach/2026-06-05_post025_photo6.jpg', pos: 'center 50%', title: 'Florida advocates at the Capitol', caption: 'Standing with fellow advocates in front of the U.S. Capitol. June 2026.', alt: 'Seven advocates in purple posing in front of the U.S. Capitol with a beagle.' },
+{ id: 'p19', cat: 'advocacy', src: 'images/outreach/2026-06-05_post025_photo8.jpg', pos: 'center 40%', title: 'On Capitol Hill', caption: 'Visiting a congressional office on Capitol Hill with Florida advocates. June 2026.', alt: 'Nine advocates in purple sashes posing with a staff member outside a congressional office, one holding a beagle.' },
+{ id: 'p20', cat: 'conf', src: 'images/outreach/2026-06-15_Florida-Geriatrics-Society_photo03.jpg', pos: 'center 38%', title: 'Speaking at the Florida Geriatrics Society', caption: 'Presenting at a Florida Geriatrics Society meeting. June 2026.', alt: 'Dr. Ilyayev speaking on a stage in front of a large screen showing his portrait.' },
+{ id: 'p21', cat: 'partners', src: 'images/outreach/2026-06-15_post022_photo1.jpg', pos: 'center 50%', title: 'Gathering of healthcare professionals', caption: 'Group photo with fellow attendees at a professional meeting. June 2026.', alt: 'About thirty people posing for a group photo in a bright meeting room with an ocean view.' },
+{ id: 'p22', cat: 'partners', src: 'images/outreach/2026-06-16_post020_photo1.jpg', pos: 'center 30%', title: 'Community partner open house', caption: 'Talking with a guest at a home care agency open house with a display on the GUIDE dementia care model. June 2026.', alt: 'Dr. Ilyayev in a pink blazer talking with a man in a blue suit in front of display tables.' },
+{ id: 'p23', cat: 'partners', src: 'images/outreach/2026-06-24_post015_photo3.jpg', pos: 'center 35%', title: 'Greeting community members', caption: 'Greeting guests at a community luncheon. June 2026.', alt: 'Dr. Ilyayev in a blue striped suit greeting an older man at a luncheon.' },
+{ id: 'p24', cat: 'partners', src: 'images/outreach/2026-06-24_post015_photo6.jpg', pos: 'center 30%', title: 'Networking with care providers', caption: 'Talking with an attendee at a networking event. June 2026.', alt: 'Dr. Ilyayev in a blue striped suit talking with a woman holding a card, with other guests behind them.' },
+{ id: 'p25', cat: 'caregiver', src: 'images/outreach/2026-07-03_Caregiver-Workshop_photo02.jpg', pos: 'center 35%', title: 'Caregiver workshop', caption: 'A working session at a caregiver workshop with partners. July 2026.', alt: 'Dr. Ilyayev standing beside a conference table with seven people seated around it.' },
+{ id: 'p26', cat: 'caregiver', src: 'images/outreach/2026-09-09_Broward-Caregivers-Day_photo1.jpg', pos: 'center 40%', title: 'Resource table at Broward Caregivers Day', caption: 'Sharing brain health and dementia resources at Broward Caregivers Day. September 2026.', alt: 'Dr. Ilyayev and four others standing behind a purple table of dementia information brochures.' },
+{ id: 'p27', cat: 'caregiver', src: 'images/outreach/2026-09-09_Broward-Caregivers-Day_photo4.jpg', pos: 'center 50%', title: 'Teaching at Broward Caregivers Day', caption: 'Presenting how to tell when a sudden change is medical, not behavioral. The slide footer shows the presenting partners. September 2026.', alt: 'A presentation slide titled When Sudden Change Is Medical, Not Behavioral, with the presenter at the left holding a microphone.' },
+{ id: 'p28', cat: 'talks', src: 'images/outreach/2026-10-25_Chabad-Russian-Center-Sunny-Isles_speaking.jpg', pos: 'center 35%', title: 'Speaking at a community luncheon', caption: 'Speaking to community members at the Chabad Russian Center in Sunny Isles. October 2026.', alt: 'Dr. Ilyayev speaking into a microphone at a podium in front of a seated audience.' }
 ];
 
+/* ---- before and after slider (home page) ---- */
+var rng=document.getElementById('cmp-range');
+if(rng){
+  var cAfter=document.getElementById('cmp-after'), cLine=document.getElementById('cmp-line'), cHandle=document.getElementById('cmp-handle'),
+      cPlanned=document.getElementById('cmp-planned'), cToday=document.getElementById('cmp-today'), cHint=document.getElementById('cmp-hint');
+  var cmp=function(pos){
+    cAfter.style.clipPath='inset(0 '+(100-pos)+'% 0 0)';
+    cLine.style.left='clamp(0px, calc('+pos+'% - 1.5px), calc(100% - 3px))';
+    cHandle.style.left='clamp(0px, calc('+pos+'% - 26px), calc(100% - 52px))';
+    cPlanned.style.opacity=pos>16?1:0;
+    cToday.style.opacity=pos<84?1:0;
+    cHint.style.opacity=pos<6?1:0;
+  };
+  rng.addEventListener('input',function(e){cmp(Number(e.target.value));});
+  cmp(Number(rng.value)||0);
+}
+
+/* ---- outreach gallery ---- */
 var state={filter:'all',openId:null};
 var chipsEl=document.getElementById('chips'), gridEl=document.getElementById('grid'), countEl=document.getElementById('count');
 var lb=document.getElementById('lightbox');
@@ -675,6 +727,7 @@ document.addEventListener('keydown',function(e){
 });
 render();
 
+/* ---- switch between the home view and the outreach view ---- */
 var homeEl=document.getElementById('view-home'), outEl=document.getElementById('view-outreach');
 function route(){
   var h=location.hash;

@@ -1,0 +1,27 @@
+name: Assemble full-quality PDF
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '_pdf_parts/**'
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble untouched 7.8 MB PDF
+        run: |
+          mkdir -p docs
+          cat _pdf_parts/part_* > docs/SouthWest_Broward_MDC_Case_for_Need.pdf
+          ACTUAL=$(sha256sum docs/SouthWest_Broward_MDC_Case_for_Need.pdf | awk '{print $1}')
+          echo "Expected: 0a94415525210a15d42d76c329ba51007905bbe7bf9bd979d3e76e74a4a161e5"
+          echo "Actual:   $ACTUAL"
+          test "$ACTUAL" = "0a94415525210a15d42d76c329ba51007905bbe7bf9bd979d3e76e74a4a161e5"
+          rm -rf _pdf_parts .github/workflows/assemble-pdf.yml
+          git config user.name "Menashe Studio"
+          git config user.email "milyayev25@gmail.com"
+          git add -A
+          git commit -m "Assemble full-quality untouched Case for Need PDF"
+          git push
