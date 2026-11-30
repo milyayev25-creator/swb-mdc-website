@@ -478,7 +478,7 @@ SEE README.md FOR THE LAUNCH CHECKLIST (placeholders, contact form, privacy page
 <div>Hours: TBD</div>
 </div>
 </div>
-<form id="eval-form" action="https://formsubmit.co/dr.erik@medbetterhealth.org" method="POST" style="flex: 1 1 440px; min-width: 0; background: #FFFFFF; color: #3D3050; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+<form id="eval-form" action="https://api.web3forms.com/submit" method="POST" style="flex: 1 1 440px; min-width: 0; background: #FFFFFF; color: #3D3050; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
 <input type="hidden" name="_subject" value="New Evaluation Request — SWBrowardMDC.org">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="false">
@@ -796,23 +796,36 @@ route();
     btn.textContent = 'Sending...';
     status.style.display = 'none';
     try {
-      var res = await fetch('https://swb-requests.sites.tab.bot/api/submit', {
+      var res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({ name: name, phone: formattedPhone, bestTime: bestTime })
+        body: JSON.stringify({
+          access_key: '5a6369b5-0666-49b6-a4b8-5169391d1d36',
+          subject: 'New Evaluation Request — SWBrowardMDC.org',
+          from_name: 'SWBrowardMDC.org Website',
+          Name: name,
+          'Phone Number': formattedPhone,
+          'Best Time to Call': bestTime
+        })
       });
       var data = await res.json();
-      if (!res.ok || !data.ok) throw new Error(data.error || 'Submission failed');
+      if (!res.ok || !data.success) throw new Error(data.message || 'Submission failed');
+      // Non-blocking backup log
+      fetch('https://swb-requests.sites.tab.bot/api/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: name, phone: formattedPhone, bestTime: bestTime })
+      }).catch(function(){});
       form.reset();
       status.style.display = 'block';
       status.style.background = '#E8F5EC';
       status.style.color = '#1B5E20';
-      status.textContent = 'Thank you! Your request has been received — our team will call you at ' + formattedPhone + ' soon.';
+      status.textContent = 'Thank you! Your request has been sent — our team will call you at ' + formattedPhone + ' soon.';
     } catch (err) {
       status.style.display = 'block';
       status.style.background = '#FDECEC';
       status.style.color = '#7A1C1C';
-      status.textContent = err.message || 'Could not send right now — please try again.';
+      status.textContent = err.message || 'Could not send right now — please email dr.erik@medbetterhealth.org directly.';
     } finally {
       btn.disabled = false;
       btn.textContent = 'Send My Request';
